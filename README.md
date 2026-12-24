@@ -4,12 +4,13 @@
 # Hi, I'm Aanya Kaistha 👋
 
 ### First-Year B.Tech Computer Engineering Student
+
 **Thapar Institute of Engineering and Technology | Patiala, India**
 
 *Exploring Computer Science, building my skills, and learning by creating.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aanya-kaistha/)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/aanyakaistha-droid)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aanya-kaistha/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/aanyakaistha-droid)
 
 </div>
 
@@ -17,11 +18,11 @@
 
 ## 👩‍💻 About Me
 
-- 🎓 Pursuing B.Tech in Computer Engineering at Thapar Institute of Engineering and Technology.
+- 🎓 First-year B.Tech Computer Engineering student at Thapar Institute of Engineering and Technology.
 - 💻 Building a strong foundation in programming and computer science.
-- 🌱 Currently exploring different areas of technology to discover my interests.
+- 🌱 Exploring different areas of technology and discovering my interests.
 - 🎯 Interested in problem-solving, software development and emerging technologies.
-- 🚀 Believe in learning by building, experimenting and improving every day.
+- 🚀 Learning by building, experimenting and improving every day.
 
 ---
 
@@ -37,13 +38,14 @@
 
 ## 🛠️ Tech Stack
 
-### Languages
+**Languages**
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-### Tools & Platforms
+**Tools & Platforms**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -59,21 +61,23 @@
 
 ## 📂 Projects
 
-| Project | Description | Tech |
+| Project | Description | Technologies |
 |:---|:---|:---|
-| Coming Soon 🚀 | Currently learning and working on my first projects. | C, HTML, CSS |
+| [PASSGUARD](https://github.com/aanyakaistha-droid/PASSGUARD) | Password strength analyzer and secure password generator. | Python, Flask |
+| [C-Tutorials](https://github.com/aanyakaistha-droid/C-Tutorials) | C programming tutorials and practice. | C |
+| [youtube](https://github.com/aanyakaistha-droid/youtube) | HTML-based project. | HTML |
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Statistics
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aanyakaistha-droid&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=aanyakaistha-droid&show_icons=true&theme=tokyonight&hide_border=true" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aanyakaistha-droid&layout=compact&theme=tokyonight&hide_border=true)
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aanyakaistha-droid&layout=compact&theme=tokyonight&hide_border=true" />
 
-![GitHub Streak](https://streak-stats.demolab.com?user=aanyakaistha-droid&theme=tokyonight&hide_border=true)
+<img width="60%" src="https://streak-stats.demolab.com?user=aanyakaistha-droid&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -83,7 +87,7 @@
 
 <div align="center">
 
-![Snake animation](https://raw.githubusercontent.com/aanyakaistha-droid/aanyakaistha-droid/output/github-contribution-grid-snake-dark.svg)
+<img src="https://raw.githubusercontent.com/aanyakaistha-droid/aanyakaistha-droid/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" />
 
 </div>
 
@@ -95,13 +99,9 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aanya_Kaistha-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aanya-kaistha/)
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github)](https://github.com/aanyakaistha-droid)
+[![GitHub](https://img.shields.io/badge/GitHub-aanyakaistha--droid-181717?style=for-the-badge&logo=github)](https://github.com/aanyakaistha-droid)
 
-</div>
-
----
-
-<div align="center">
+<br/>
 
 *Learning today. Building tomorrow.* ✨
 

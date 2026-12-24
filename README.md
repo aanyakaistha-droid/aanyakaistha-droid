@@ -9,8 +9,8 @@
 
 *Exploring Computer Science, building my skills, and learning by creating.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aanya-kaistha/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/aanyakaistha-droid)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aanya-kaistha/)
+[![GitHub](https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aanyakaistha-droid)
 
 </div>
 
@@ -69,15 +69,11 @@
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Contributions & Streak
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=aanyakaistha-droid&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aanyakaistha-droid&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="60%" src="https://streak-stats.demolab.com?user=aanyakaistha-droid&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=aanyakaistha-droid&theme=tokyonight&hide_border=true&cache_seconds=86400" width="85%" alt="GitHub Contributions and Streak Statistics" />
 
 </div>
 
@@ -87,21 +83,13 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/aanyakaistha-droid/aanyakaistha-droid/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" />
+<img src="https://raw.githubusercontent.com/aanyakaistha-droid/aanyakaistha-droid/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
 
 </div>
 
 ---
 
-## 🤝 Connect With Me
-
 <div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aanya_Kaistha-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aanya-kaistha/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-aanyakaistha--droid-181717?style=for-the-badge&logo=github)](https://github.com/aanyakaistha-droid)
-
-<br/>
 
 *Learning today. Building tomorrow.* ✨
 

@@ -5,7 +5,7 @@ First-year B.Tech student at Thapar Institute, learning to build things with cod
 ## 👋 About Me
 
 - Building a strong foundation in programming and computer science.
-- Exploring web development, AI, data analytics and app development.
+- Exploring web development.
 - Member of LEAD Society TIET.
 
 ## 🚧 Currently Learning

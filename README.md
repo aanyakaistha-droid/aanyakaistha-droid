@@ -39,8 +39,8 @@ First-year B.Tech student at Thapar Institute, learning to build things with cod
 
 | Project | Description | Links |
 | --- | --- | --- |
-| **PASSGUARD** | My CS50x final project | [Repo](YOUR_REPO_LINK) |
-| **C Practice** | Programs from my C homework sets (in progress) | [Repo](YOUR_REPO_LINK) |
+| **PASSGUARD** | My CS50x final project; A password strength checker as well as a strong password generator. | [Repo]((https://github.com/aanyakaistha-droid/PASSGUARD)) |
+| **YouTube Clone** | Built a clone of YouTube Homepage using HTML and CSS | [Repo]((https://github.com/aanyakaistha-droid/youtube)) |
 
 
 ## 📊 GitHub Stats

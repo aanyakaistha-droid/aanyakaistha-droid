@@ -14,7 +14,7 @@ First-year B.Tech student at Thapar Institute, learning to build things with cod
 - Problem solving and algorithms
 - Fundamentals of web development
 
-## 🧰 Tech Stack I'm Learning
+## 🧰 Tech Stack
 
 <h3 align="center">Languages</h3>
 <p align="center">
@@ -33,4 +33,11 @@ First-year B.Tech student at Thapar Institute, learning to build things with cod
   <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">
   <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+</p>
+
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=aanyakaistha-droid&theme=tokyonight&hide_border=true" alt="GitHub streak stats">
 </p>

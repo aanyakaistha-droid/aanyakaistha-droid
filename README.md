@@ -2,13 +2,13 @@
 
 First-year B.Tech student at Thapar Institute, learning to build things with code.
 
-## About Me
+## 👋 About Me
 
 - Building a strong foundation in programming and computer science.
 - Exploring web development, AI, data analytics and app development.
 - Member of LEAD Society TIET.
 
-## Currently Learning
+## 🚧 Currently Learning
 
 - C programming
 - Problem solving and algorithms
@@ -34,6 +34,13 @@ First-year B.Tech student at Thapar Institute, learning to build things with cod
   <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
 </p>
+
+## 📁 Projects
+
+| Project | Description | Links |
+| --- | --- | --- |
+| **PASSGUARD** | My CS50x final project | [Repo](YOUR_REPO_LINK) |
+| **C Practice** | Programs from my C homework sets (in progress) | [Repo](YOUR_REPO_LINK) |
 
 
 ## 📊 GitHub Stats

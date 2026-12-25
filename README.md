@@ -1,32 +1,32 @@
-
 # Hi, I'm Aanya Kaistha
 
 First-year B.Tech student at Thapar Institute, learning to build things with code.
 
 ## About Me
 
-- Pursuing B.Tech and building a strong foundation in computer science.
 - Building a strong foundation in programming and computer science.
-- Currently exploring different areas of technology to discover my interests.
+- Exploring web development, AI, data analytics and app development.
+- Member of LEAD Society TIET.
+- Interested in content creation and video making.
 
 ## Currently Learning
 
-- Problem-solving and algorithms
 - C programming
+- Problem solving and algorithms (CS50x)
 - Fundamentals of web development
+- Git and GitHub
+
+## Goals
+
+- Complete my C practice sets.
+- Build my first C project: a college records system.
+- Find a tech path I enjoy and ship a project in it.
 
 ## Tech Stack
 
-### Languages
-- C, HTML, CSS
+Languages: C, Python (learning)
+Tools: Git, GitHub, VS Code
 
-### Tools & Platforms
-- Git, GitHub, VS Code
+## GitHub Stats
 
-## Certifications
-
-- CS50x: Harvard's Introduction to Computer Science
-
-## Connect with me
-
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aanya-kaistha/)
+![GitHub streak](https://streak-stats.demolab.com/?user=aanyakaistha-droid&theme=tokyonight&hide_border=true)

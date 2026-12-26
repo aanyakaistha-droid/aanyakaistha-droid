@@ -1,12 +1,11 @@
 # Hi, I'm Aanya Kaistha
 
-First-year B.Tech student at Thapar Institute, learning to build things with code.
-
 ## 👋 About Me
 
+- 1st-year B.E. in CS at Thapar Institute of Engineering & Technology, Patiala
 - Building a strong foundation in programming and computer science.
 - Exploring web development.
-- Member of LEAD Society TIET.
+- Member of LEAD Society TIET. (Since Oct 2026 - Present)
 
 ## 🚧 Currently Learning
 

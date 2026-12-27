@@ -5,7 +5,7 @@
 - 1st-year B.E. in CS at Thapar Institute of Engineering & Technology, Patiala
 - Building a strong foundation in programming and computer science.
 - Exploring web development.
-- Member of LEAD Society TIET. (Since Oct 2026 - Present)
+- Member of LEAD Society TIET. (Since Sept 2026 - Present)
 
 ## 🚧 Currently Learning
 

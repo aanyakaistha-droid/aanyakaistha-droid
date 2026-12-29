@@ -7,12 +7,16 @@
 - Exploring web development.
 - Member of LEAD Society TIET. (Since Sept 2026 - Present)
 
-## 🚧 Currently Learning
+## 💻 Currently Learning
 
 - C programming
 - Problem solving and algorithms
-- Fundamentals of web development
+- JavaScript
 
+## 🚧 Currently Building
+
+- Attendance tracker for college going students.
+  
 ## 🧰 Tech Stack
 
 <h3 align="center">Languages</h3>
